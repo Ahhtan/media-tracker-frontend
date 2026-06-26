@@ -1,0 +1,15 @@
+:root {
+  --bg: #0f0e13;
+  --accent: #f5a623;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: #fff;
+}
